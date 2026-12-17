@@ -1,0 +1,13 @@
+*{
+    background-color: #f4f7fb;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+}
+h1,h2,h3{
+    color: #0f0f0f;
+}
+    main{
+        text-transform: uppercase;
+    }
